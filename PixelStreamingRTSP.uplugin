@@ -1,0 +1,66 @@
+{
+	"FileVersion": 3,
+	"Version": 1.0,
+	"VersionName": "1.0",
+	"FriendlyName": "Pixel Streaming 2 RTSP",
+	"Description": "Streaming of Unreal Engine audio and rendering over RTSP. The plugin hosts an RTSP server that clients such as VLC, ffmpeg or GStreamer can pull from, like an IP camera.",
+	"Category": "Graphics",
+	"CreatedBy": "TensorWorks",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EnabledByDefault": false,
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "PixelStreamingRTSPSettings",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [ "Win64" ],
+			"TargetDenyList": [ ]
+		},
+		{
+			"Name": "PixelStreamingRTSP",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [ "Win64" ],
+			"TargetDenyList": [ ]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "PixelStreaming2",
+			"Enabled": true
+		},
+		{
+			"Name": "PixelCapture",
+			"Enabled": true
+		},
+		{
+			"Name": "AVCodecsCore",
+			"Enabled": true
+		},
+		{
+			"Name": "NVCodecs",
+			"Enabled": true,
+			"PlatformAllowList": [ "Win64", "Linux" ]
+		},
+		{
+			"Name": "WMFCodecs",
+			"Enabled": true,
+            "PlatformAllowList": [ "Win64" ]
+		},
+		{
+			"Name": "WmfMedia",
+			"Enabled": true,
+			"PlatformAllowList": [ "Win64" ]
+		},
+		{
+			"Name": "LibOpusCodecs",
+			"Enabled": true
+		}
+	]
+}
